@@ -25,7 +25,7 @@ Hivewire 0.4.4 is a local standard-library Python coordination engine. Its `.git
 
 The experimental companion lives in `fleet/core.py` and is launched with `python -m fleet` from a source checkout. It is not added to the skill installer or asserted to be a mature distributed Hivewire feature. Worker profiles can call existing installed Hivewire CLI commands locally. The pilot verifies the final candidate commit with its configured local verification command; full machine-readable import of all Hivewire local merge/goal closure receipts is a follow-on integration gate.
 
-Jani's JSMT/1 probe protocol is read-only telemetry with TLS authentication, not a remote-command channel. HWP/1 is distinct and requires independent authorization.
+Edge is the intended operational telemetry owner; legacy Jani telemetry remains a read-only migration dependency, not a remote-command channel. HWP/1 is distinct and requires independent authorization. The candidate scoped local Edge summary is an observation, not a signed grant or a substitute for HWP/1 authorization.
 
 ## 3. Target architecture
 
@@ -168,7 +168,7 @@ The `worker-once` command runs one poll/execution/flush cycle. `python -m fleet.
 
 For a staged authorized website, Felix can run browser profiles, Joseph a protocol-level load profile and Alex diagnostic jobs. Each local Hivewire board coordinates its agents. Douglas coordinates campaign goals, workers, approved target boundaries and final code integration.
 
-Telemetry should be handled through Jani Probe/OpenTelemetry, not by sending high-cardinality raw load events over HWP/1. The load controller must measure actual delivered iterations, target latency, transport errors, application correctness and generator resource saturation. It must enforce approved target host allowlists, rate/concurrency caps and an emergency stop independently of Master connectivity.
+Telemetry should be handled through the approved Edge/OpenTelemetry collection path, not by sending high-cardinality raw load events over HWP/1. The load controller must measure actual delivered iterations, target latency, transport errors, application correctness and generator resource saturation. It must enforce approved target host allowlists, rate/concurrency caps and an emergency stop independently of Master connectivity.
 
 Real-browser capture should be scoped to dedicated test sessions. Desktop capture of a person's machine requires explicit visible consent; HWP/1 completion machinery never grants screen access.
 
@@ -207,7 +207,7 @@ The current implementation is not safe for arbitrary untrusted code on Douglas M
 
 ## 9. Product positioning
 
-HWP/1 should become a native, evidence-centered Hivewire fleet protocol: agents coordinate locally; nodes are independently authenticated; the global Master schedules work and merges only independently verified results. Jani remains an optional agent and telemetry source, never an implicit authority grant. Once hardened, the same foundation supports distributed engineering, regression testing, traffic simulation and remote diagnostics.
+HWP/1 should become a native, evidence-centered Hivewire fleet protocol: agents coordinate locally; nodes are independently authenticated; the global Master schedules work and merges only independently verified results. Jani remains an optional governed agent and may consume scoped Edge telemetry summaries; neither is an implicit authority grant. Once hardened, the same foundation supports distributed engineering, regression testing, traffic simulation and remote diagnostics.
 
 ## 10. Hardening progress and remaining gates (updated 2026-10-27)
 
